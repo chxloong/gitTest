@@ -1,0 +1,23 @@
+# 编辑器与工具数据
+.workbuddy/
+.codebuddy/
+.vscode/
+.idea/
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+out/
+__pycache__/
+*.pyc
+
+# 日志与本地环境变量
+*.log
+.env
+.env.local
